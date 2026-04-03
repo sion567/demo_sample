@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':adapter-dal:adapter-dal-jpa')
+
+}

@@ -1,0 +1,15 @@
+plugins {
+    id 'java-library'
+}
+
+jar { enabled = true }
+
+dependencies {
+    api project(':common-lib')
+    implementation project(':core-api:core-auth-api')
+
+    compileOnly 'io.projectreactor:reactor-core'
+    compileOnly 'jakarta.persistence:jakarta.persistence-api'
+
+    testImplementation 'com.baomidou:mybatis-plus-boot-starter-test:3.5.15'
+}

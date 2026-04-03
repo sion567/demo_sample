@@ -1,0 +1,8 @@
+dependencies {
+    implementation project(':core-api:core-user-api')
+    implementation project(':core-api:core-token-api')
+
+    implementation project(':common-lib')
+
+    implementation 'org.springframework.boot:spring-boot-starter'
+}

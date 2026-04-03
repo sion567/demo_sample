@@ -1,0 +1,14 @@
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':core-api:core-audit-api')
+    implementation project(':core-api:core-user-api')
+    implementation project(':logic-service:service-audit')
+
+    implementation project(':common-component:common-webflux:common-core')
+
+    implementation 'io.projectreactor:reactor-core'
+
+    compileOnly 'org.springframework.boot:spring-boot-starter-aop:3.5.13'
+    compileOnly 'org.springframework.boot:spring-boot-starter-webmvc'
+    compileOnly 'org.springframework.boot:spring-boot-starter-security'
+}

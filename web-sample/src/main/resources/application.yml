@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: demo
+  webflux:
+    problemdetail:
+      enabled: true
+  profiles:
+    active: dev
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    serialization:
+      indent_output: true
+      write_dates_as_timestamps: false
+  codec:
+    max-in-memory-size: 10MB
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+app:
+  security:
+    allowed-ip: 192.168.1.100
+
+
+sm4:
+  key: "your-custom-key-"
+  iv: "your-custom-iv--"

@@ -1,0 +1,12 @@
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':core-api:core-token-api')
+    implementation project(':adapter-dal:adapter-dal-mybatis')
+
+    implementation "org.mapstruct:mapstruct:${mapstructVersion}"
+    annotationProcessor "org.projectlombok:lombok-mapstruct-binding:${lombokMapstructBindingVersion}"
+    annotationProcessor "org.mapstruct:mapstruct-processor:${mapstructVersion}"
+
+    compileOnly 'com.baomidou:mybatis-plus-spring-boot4-starter:3.5.16'
+    testImplementation 'com.baomidou:mybatis-plus-boot-starter-test:3.5.15'
+}

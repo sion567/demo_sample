@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(':common-lib')
+
+    implementation 'org.flowable:flowable-engine:8.0.0'
+}

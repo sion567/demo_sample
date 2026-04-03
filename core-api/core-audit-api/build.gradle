@@ -1,0 +1,11 @@
+plugins {
+    id 'java-library'
+}
+
+jar { enabled = true }
+
+dependencies {
+    api project(':common-lib')
+
+    testImplementation 'com.baomidou:mybatis-plus-boot-starter-test:3.5.15'
+}

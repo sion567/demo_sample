@@ -1,0 +1,43 @@
+rootProject.name = 'demo'
+include 'common-lib'
+
+
+include 'core-api:core-auth-api'
+include 'core-api:core-user-api'
+include 'core-api:core-audit-api'
+include 'core-api:core-token-api'
+include 'core-api:core-list-api'
+
+include 'adapter-dal:adapter-dal-jpa'
+include 'adapter-dal:adapter-dal-mybatis'
+
+include 'adapter-persistence:adapter-token-jpa'
+include 'adapter-persistence:adapter-token-mybatis'
+include 'adapter-persistence:adapter-token-redis'
+include 'adapter-persistence:adapter-audit-jpa'
+include 'adapter-persistence:adapter-audit-mybatis'
+include 'adapter-persistence:adapter-user-jpa'
+include 'adapter-persistence:adapter-user-mybatis'
+include 'adapter-persistence:adapter-list-jpa'
+include 'adapter-persistence:adapter-list-mybatis'
+include 'adapter-persistence:adapter-list-redis'
+
+include 'logic-service:service-audit'
+include 'logic-service:service-list'
+include 'logic-service:service-user'
+include 'logic-service:service-auth'
+
+include 'common-component:common-webmvc:common-core'
+include 'common-component:common-webmvc:security-starter'
+include 'common-component:common-webmvc:audit-log-starter'
+include 'common-component:common-webmvc:list-starter'
+
+include 'common-component:common-webflux:common-core'
+include 'common-component:common-webflux:security-starter'
+include 'common-component:common-webflux:audit-log-starter'
+include 'common-component:common-webflux:list-starter'
+
+
+include 'task'
+include 'flow'
+include 'web-sample'

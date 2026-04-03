@@ -1,0 +1,11 @@
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':core-api:core-audit-api')
+    implementation project(':core-api:core-list-api')
+
+    // 基础框架依赖
+    // 必须引入，因为需要 @Service, @Async, @Configuration 等注解
+    implementation 'org.springframework.boot:spring-boot-starter'
+
+
+}

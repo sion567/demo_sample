@@ -1,0 +1,5 @@
+${AnsiColor.BRIGHT_CYAN}
+${AnsiColor.BRIGHT_MAGENTA} :: Spring Boot 4+ :: ${AnsiColor.BRIGHT_YELLOW} (v${spring-boot.version}) ${AnsiColor.BRIGHT_CYAN}
+${AnsiStyle.FAINT}----------------------------------------------------------------------
+${AnsiColor.BRIGHT_GREEN}  >> Status: System Online
+${AnsiStyle.NORMAL}

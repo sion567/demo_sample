@@ -1,0 +1,14 @@
+jar { enabled = true }
+
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':adapter-dal:adapter-dal-jpa')
+    implementation project(':core-api:core-user-api')
+
+    compileOnly 'org.springframework.security:spring-security-core'
+    compileOnly 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testRuntimeOnly 'com.h2database:h2'
+}

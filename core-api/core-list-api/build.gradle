@@ -1,0 +1,10 @@
+plugins {
+    id 'java-library'
+}
+
+jar { enabled = true }
+
+dependencies {
+    api project(':common-lib')
+
+}

@@ -1,0 +1,8 @@
+dependencies {
+    implementation project(':common-lib')
+    implementation project(':core-api:core-user-api')
+
+    implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+}
